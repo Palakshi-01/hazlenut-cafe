@@ -74,3 +74,11 @@ Hazlenut — Italian Aesthetic Cafe
 - Vanilla JavaScript: Mobile navigation toggle, interactive menu
   category filtering, and contact form validation.
 - Hosting: GitHub Pages (free public static website hosting).
+
+7. PROJECT LINKS
+----------------
+- Live Website Link:
+  https://palakshi-01.github.io/hazlenut-cafe/
+- Source Code Repository Link:
+  https://github.com/Palakshi-01/hazlenut-cafe
+
