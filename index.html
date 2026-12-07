@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hazlenut — Italian Aesthetic Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-tag">HAZLENUT &bull; ITALIAN CAFÉ</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">OUR STORY</a>
+        <a href="#menu">MENU</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-editorial">
+      <div class="hero-title-row">
+        <img src="assets/Chic Cat with Coffee and Chestnuts.png" alt="Chic cat with coffee and chestnuts" class="hero-float hero-float-left" />
+        <h1 class="hero-display">HAZLENUT<br />CAFÉ</h1>
+        <img src="assets/download (58).png" alt="Artisan Italian coffee" class="hero-float hero-float-right" />
+      </div>
+      <p class="hero-subtitle">WHERE WARMTH MEETS TRADITION</p>
+      <p class="hero-lead">
+        Hazlenut represents the balance between Italian roasting heritage and
+        unhurried hospitality. Handcrafted hazelnut-infused espresso,
+        slow-fermented cornetti, and a warm space made for conversation.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="container hero-strip">
+      <img src="assets/Hazlenut Matcha Minimalist Ad.png" alt="Hazlenut Matcha Minimalist Ad" class="strip-img" />
+      <img src="assets/Hazlenut Iced Latte Poster.png" alt="Hazlenut Iced Latte Poster" class="strip-img" />
+      <img src="assets/Retro Hazelnut Iced Coffee Poster.png" alt="Retro Hazelnut Iced Coffee Poster" class="strip-img" />
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <img src="assets/Tiramisu poster in figma.jpeg" alt="Artisanal Italian Tiramisu at Hazlenut Café" class="about-img" />
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">Our Story</span>
+        <h2>Rooted in Italian Tradition</h2>
+        <p>
+          At Hazlenut, every cup begins with small-batch northern Italian roasts
+          and roasted Piedmont hazelnuts. We believe coffee isn't meant to be
+          rushed—it's a daily ritual.
+        </p>
+        <p>
+          Whether you're stopping by for a morning cortado or settling in for an
+          afternoon of reading, our space blends warm terracotta tones, natural
+          stone, and the aroma of freshly baked pastries.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight">
+            <strong>100%</strong>
+            <span>Single-Origin Arabica</span>
+          </div>
+          <div class="highlight">
+            <strong>Daily</strong>
+            <span>In-House Pastries</span>
+          </div>
+          <div class="highlight">
+            <strong>Cozy</strong>
+            <span>Wi-Fi &amp; Quiet Corners</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">La Carta</span>
+        <h2>Signature Offerings</h2>
+        <p>Crafted fresh to order using seasonal ingredients and traditional recipes.</p>
+      </div>
+
+      <div class="menu-filters" role="tablist" aria-label="Menu categories">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="coffee">Espresso &amp; Coffee</button>
+        <button class="filter-btn" data-category="pastries">Pastries &amp; Bakery</button>
+        <button class="filter-btn" data-category="specials">Seasonal Specials</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-top">
+            <h3>Hazlenut Cortado</h3>
+            <span class="price">$5.00</span>
+          </div>
+          <p>Double ristretto balanced with steamed milk and house-made roasted hazelnut praline.</p>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-card-top">
+            <h3>Classic Espresso Romano</h3>
+            <span class="price">$3.75</span>
+          </div>
+          <p>Rich, velvety espresso served with a twist of fresh Amalfi lemon peel.</p>
+        </article>
+
+        <article class="menu-card" data-category="specials">
+          <div class="menu-card-top">
+            <h3>Tiramisu Iced Latte</h3>
+            <span class="price">$6.25</span>
+          </div>
+          <p>Chilled espresso layered with mascarpone cold foam and dusted with dark cocoa.</p>
+        </article>
+
+        <article class="menu-card" data-category="pastries">
+          <div class="menu-card-top">
+            <h3>Pistachio Cornetto</h3>
+            <span class="price">$5.25</span>
+          </div>
+          <p>Flaky, golden Italian croissant filled with silky Sicilian pistachio cream.</p>
+        </article>
+
+        <article class="menu-card" data-category="pastries">
+          <div class="menu-card-top">
+            <h3>Almond &amp; Fig Biscotti</h3>
+            <span class="price">$4.00</span>
+          </div>
+          <p>Twice-baked crunchy cantucci studded with toasted almonds and dried figs.</p>
+        </article>
+
+        <article class="menu-card" data-category="specials">
+          <div class="menu-card-top">
+            <h3>Affogato al Caffè</h3>
+            <span class="price">$6.50</span>
+          </div>
+          <p>Artisanal vanilla bean gelato drowned in a hot shot of Hazlenut espresso.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Atmosphere</span>
+        <h2>Moments at Hazlenut</h2>
+        <p>A glimpse into our daily pours, warm lighting, and pastry counter.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/Hazlenut Café Lifestyle Branding.png" alt="Hazlenut iced latte and croissant" class="gallery-img" />
+        <img src="assets/happy october 1st 🍂.jpeg" alt="Matcha latte and cookie at Hazlenut" class="gallery-img" />
+        <img src="assets/download (61).jpeg" alt="Iced coffee evening aesthetic" class="gallery-img" />
+        <img src="assets/Hazlenut Coffee Skyward Style.png" alt="Hazlenut iced coffee skyward aesthetic" class="gallery-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Kind Words</span>
+        <h2>Loved by Locals</h2>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="quote-card">
+          <p>"The Hazlenut Cortado is unmatched. The warm lighting and quiet music make it my favorite spot to work every morning."</p>
+          <footer>— Elena M.</footer>
+        </blockquote>
+        <blockquote class="quote-card">
+          <p>"Feels like stepping into a little café in Milan. Their pistachio cornetto melts in your mouth."</p>
+          <footer>— Marco R.</footer>
+        </blockquote>
+        <blockquote class="quote-card">
+          <p>"Booked a table for a weekend catch-up with friends. Cozy aesthetic, friendly baristas, and incredible coffee."</p>
+          <footer>— Sophia L.</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Table Inquiry -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow">Visit Us</span>
+        <h2>Reserve a Table or Say Ciao</h2>
+        <p>Planning a morning coffee date or a small gathering? Send us an inquiry and we'll save your favorite corner.</p>
+        <ul class="info-list">
+          <li><strong>Address:</strong> 124 Via Roma Lane, Downtown</li>
+          <li><strong>Mon – Fri:</strong> 7:00 AM – 8:00 PM</li>
+          <li><strong>Sat – Sun:</strong> 8:00 AM – 9:00 PM</li>
+          <li><strong>Email:</strong> ciao@hazlenutcafe.com</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="inquiryForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Palakshi" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="guests">Party Size</label>
+          <select id="guests" name="guests">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="4">3–4 Guests</option>
+            <option value="6+">5+ Guests (Group)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message / Preferred Time</label>
+          <textarea id="message" name="message" rows="3" placeholder="Saturday at 10:30 AM, window seat if available..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Hazlenut Café. Crafted with warmth.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Top</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

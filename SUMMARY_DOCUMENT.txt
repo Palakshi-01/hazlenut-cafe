@@ -1,0 +1,76 @@
+PROJECT SUMMARY DOCUMENT
+Hazlenut — Italian Aesthetic Cafe
+======================================================================
+
+1. BUSINESS BRIEF
+-----------------
+- Business Name: Hazlenut
+- Category: Local Specialty Cafe & Artisanal Bakery
+- Concept: An Italian-inspired aesthetic cafe offering handcrafted
+  espresso drinks, slow-fermented pastries, and a warm, unhurried
+  atmosphere designed for coffee lovers, students, and weekend guests.
+- Permission & Collaboration: Concept developed around owner-style
+  requirements to showcase the cafe's brand identity, signature menu,
+  and table inquiry experience online.
+
+2. WEBSITE GOALS
+----------------
+1. Showcase Brand Aesthetic & Menu:
+   Present Hazlenut's signature Italian coffees, pastries, and seasonal
+   specials in a clean, editorial layout.
+2. Drive Foot Traffic & Inquiries:
+   Make it easy for visitors to view opening hours, location, and
+   submit table reservation inquiries.
+3. Build Trust & Community:
+   Highlight customer testimonials and a curated visual gallery of the
+   cafe's atmosphere and drinks.
+
+3. TARGET AUDIENCE
+------------------
+- Local Coffee Enthusiasts: Customers looking for authentic espresso,
+  matcha, and artisanal Italian pastries.
+- Students & Remote Professionals: Visitors seeking a cozy, aesthetic
+  space to read, study, or work.
+- Weekend Visitors & Groups: Friends and families looking for brunch
+  spots or small-gathering reservations.
+
+4. REQUIRED FEATURES
+--------------------
+- Responsive Navigation Bar: Sticky top header with smooth scrolling
+  and mobile hamburger menu.
+- Editorial Hero Section: Centered display title with floating cafe
+  illustrations, intro copy, call-to-action buttons, and a 3-poster
+  showcase strip.
+- About Us / Our Story: Brand story highlighting Italian roasting
+  traditions and daily-baked pastries.
+- Interactive Menu: Filterable categories (All, Espresso & Coffee,
+  Pastries & Bakery, Seasonal Specials) with prices and descriptions.
+- Visual Gallery: 4-column responsive gallery displaying photography
+  in natural aspect ratios.
+- Testimonials: Customer reviews showcasing the cafe experience.
+- Contact & Table Inquiry Form: Interactive form with JavaScript
+  validation and instant confirmation feedback, plus hours & address.
+
+5. DESIGN PREFERENCES
+---------------------
+- Aesthetic Direction: Deep, warm Italian cafe editorial style with
+  generous spacing and classic serif typography.
+- Color Palette (Deep Cherry & Warm Ivory):
+  * Deep Cherry (#4A0E14)       - Main background
+  * Oxblood Cherry (#3B0A0F)    - Alternating section background
+  * Card Cherry (#59141B)       - Menu, quote, and form cards
+  * Warm Ivory (#FAF6F0)        - Primary text and hover highlights
+  * Champagne Ivory (#E8D5C4)   - Primary buttons and accents
+  * Muted Rose-Ivory (#DFC9C2)  - Secondary body text
+- Typography:
+  * Headings: Cormorant Garamond (editorial serif)
+  * Body: Plus Jakarta Sans (clean sans-serif)
+
+6. CHOSEN TECH STACK
+--------------------
+- HTML5: Semantic page structure and accessible sections.
+- CSS3: CSS variables for the color palette, Flexbox & CSS Grid for
+  responsive layouts, and clean transitions.
+- Vanilla JavaScript: Mobile navigation toggle, interactive menu
+  category filtering, and contact form validation.
+- Hosting: GitHub Pages (free public static website hosting).
